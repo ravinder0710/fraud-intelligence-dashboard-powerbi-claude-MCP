@@ -1,0 +1,62 @@
+// ============================================================================
+// FINANCIAL FRAUD INTELLIGENCE & BEHAVIORAL RISK SURVEILLANCE
+// Core DAX Calculation Measures for Power BI Semantic Model
+// Dataset: Highbridge Digital Banking (37,901 Transactions, ₦784M Volume)
+// ============================================================================
+
+// 1. Total Transaction Count
+Total Transactions = COUNTROWS(FraudTransactions)
+
+// 2. Confirmed Fraud Cases
+Confirmed Fraud Cases = 
+CALCULATE(
+    COUNTROWS(FraudTransactions),
+    FraudTransactions[is_fraud] = TRUE()
+)
+
+// 3. Baseline Confirmed Fraud Rate
+Confirmed Fraud Rate = 
+DIVIDE([Confirmed Fraud Cases], [Total Transactions], 0)
+
+// 4. Gross Transaction Volume (₦)
+Total Transaction Volume = SUM(FraudTransactions[transaction_amount])
+
+// 5. Direct Capital Exposed to Fraud (Compromised Volume ₦19M)
+Value Exposed to Fraud = 
+CALCULATE(
+    SUM(FraudTransactions[transaction_amount]),
+    FraudTransactions[is_fraud] = TRUE()
+)
+
+// 6. Capital Risk Exposure Rate (%)
+Value Exposed Rate = 
+DIVIDE([Value Exposed to Fraud], [Total Transaction Volume], 0)
+
+// 7. Behavioral Signal 1: Foreign IP Fraud Rate (10.2x Uplift)
+Foreign IP Fraud Rate = 
+CALCULATE(
+    [Confirmed Fraud Rate],
+    FraudTransactions[is_foreign_ip] = TRUE()
+)
+
+// 8. Behavioral Signal 2: 3+ Failed Logins Brute Force Rate (6.6x Uplift)
+Failed Logins Fraud Rate = 
+CALCULATE(
+    [Confirmed Fraud Rate],
+    FraudTransactions[failed_login_attempts] >= 3
+)
+
+// 9. Model Separation Gap (Average Risk Score Differential)
+Fraud Cohort Avg Risk = 
+CALCULATE(
+    AVERAGE(FraudTransactions[risk_score]),
+    FraudTransactions[is_fraud] = TRUE()
+)
+
+Legitimate Cohort Avg Risk = 
+CALCULATE(
+    AVERAGE(FraudTransactions[risk_score]),
+    FraudTransactions[is_fraud] = FALSE()
+)
+
+Risk Separation Gap = [Fraud Cohort Avg Risk] - [Legitimate Cohort Avg Risk]
