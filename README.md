@@ -1,19 +1,19 @@
 # 🛡️ AI-First Financial Fraud Behavioral Risk & Decision Engine
-### Autonomous FastMCP Surveillance Copilot, Proactive Uplift Detection & P1/P2/P3 Control Governance
-**Stack:** Microsoft Power BI · Power Query (M) · DAX · Power BI MCP Connect with VS Code via Claude Server · Relational Modeling
+### Autonomous Microsoft Power BI MCP via VS Code through Claude Surveillance Copilot, Proactive Uplift Detection & P1/P2/P3 Control Governance
+**Stack:** Microsoft Power BI · Power Query (M) · DAX · Microsoft Power BI MCP via VS Code through Claude Server · Relational Modeling
 
 [![Power BI](https://img.shields.io/badge/Power_BI-Interactive_Dashboards-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![DAX](https://img.shields.io/badge/DAX-Risk_Formulas_&_KPIs-orange?style=for-the-badge)](https://learn.microsoft.com/en-us/dax/)
-[![FastMCP](https://img.shields.io/badge/Power_BI_MCP_Connect_with_VS_Code_via_Claude-Modeling-FF6F00?style=for-the-badge&logo=fastapi&logoColor=white)](https://github.com/jlowin/fastmcp)
+[![Model Context Protocol (MS Power BI MCP & Excel MCP)](https://img.shields.io/badge/Microsoft_Power_BI_MCP_via_VS_Code_through_Claude-Modeling-FF6F00?style=for-the-badge&logo=fastapi&logoColor=white)](https://github.com/jlowin/fastmcp)
 [![Domain](https://img.shields.io/badge/Domain-FinTech_Fraud_Surveillance-red?style=for-the-badge)]()
 
 ---
 
 ## 📌 Executive Summary & Business ROI
-Static compliance dashboards alert security teams long after fraudulent wires clear. This solution shifts payment surveillance to an **AI-augmented, proactive anomaly detection and automated control-governance workflow** built with **Microsoft Power BI** and **Power BI MCP Connect with VS Code via Claude Server**:
+Static compliance dashboards alert security teams long after fraudulent wires clear. This solution shifts payment surveillance to an **AI-augmented, proactive anomaly detection and automated control-governance workflow** built with **Microsoft Power BI** and **Microsoft Power BI MCP via VS Code through Claude Server**:
 
 - 🚨 **Proactive Problem Detection**: Evaluates **37,901 Highbridge transaction logs (₦784M total flow)** to automatically expose hidden attack signatures — isolating a **10.2× fraud uplift on foreign IP logins (24.8% fraud rate)**, **6.6× uplift on 3+ failed login bursts**, and **3.6× uplift on first-time beneficiary transfers**.
-- 🤖 **Automated Decision-Support Workflow**: Connects a Python **FastMCP server directly to Claude AI** over the Power BI Star Schema with zero credential exposure, programmatically auditing DAX risk scores (**92.7 Fraud vs. 48.3 Legitimate — a +44.4-pt separation**) and outputting enforceable **P1 / P2 / P3 security rules** (step-up MFA, cooling windows, velocity locks).
+- 🤖 **Automated Decision-Support Workflow**: Connects a Python **Microsoft Power BI MCP via VS Code through Claude server directly to Claude AI** over the Power BI Star Schema with zero credential exposure, programmatically auditing DAX risk scores (**92.7 Fraud vs. 48.3 Legitimate — a +44.4-pt separation**) and outputting enforceable **P1 / P2 / P3 security rules** (step-up MFA, cooling windows, velocity locks).
 - 💰 **Measured Business ROI**: Isolated **924 confirmed fraud events protecting ₦19.0M in direct compromised capital** across 8,878 accounts while compressing fraud analyst triage turnaround from hours of ad-hoc SQL querying to seconds.
 
 ---
@@ -76,7 +76,7 @@ flowchart TD
     end
 
     C --> StarSchema
-    StarSchema --> F["AI-Augmented DAX Surveillance Engine via Power BI MCP Connect with VS Code via Claude"]
+    StarSchema --> F["AI-Augmented DAX Surveillance Engine via Microsoft Power BI MCP via VS Code through Claude"]
     
     F --> G["Signal 1: Foreign IP (24.8% Fraud Rate, 10.2x Uplift)"]
     F --> H["Signal 2: 3+ Failed Logins (16.1% Fraud Rate, 6.6x Uplift)"]
@@ -157,11 +157,11 @@ fraud-intelligence-dashboard-powerbi/
 ├── highbridge_fraud_detection_dataset_2026.csv                         # Clean transaction dataset (37,901 records, ₦784M volume)
 ├── Fraud_Intelligence_Dashboard_Complete_Project_Report_v3.docx       # In-depth 21-section executive documentation & DAX catalogue
 │
-├── data_architecture_pipeline.png                                     # Star Schema Architecture & Power BI MCP Connect with VS Code via Claude Surveillance Pipeline
+├── data_architecture_pipeline.png                                     # Star Schema Architecture & Microsoft Power BI MCP via VS Code through Claude Surveillance Pipeline
 ├── dashboard_overview_page.png                                         # View 1: Executive KPI overview & channel/tenure diagnostics
 ├── dashboard_descriptions_page.png                                     # View 2: Prioritized P1/P2/P3 risk recommendations
 │
-├── requirements.txt                                                    # Power BI MCP Connect with VS Code via Claude server dependencies
+├── requirements.txt                                                    # Microsoft Power BI MCP via VS Code through Claude server dependencies
 ├── .gitignore                                                          # Ignores temp files, Office locks (~$*), and caches
 └── README.md                                                           # Master project pitch deck & technical risk architecture
 ```
