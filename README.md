@@ -2,6 +2,7 @@
 ### Autonomous Microsoft Power BI MCP via VS Code through Claude Surveillance Copilot, Proactive Uplift Detection & P1/P2/P3 Control Governance
 **Stack:** Microsoft Power BI · Power Query (M) · DAX · Microsoft Power BI MCP via VS Code through Claude Server · Relational Modeling
 
+[![Live Case Study](https://img.shields.io/badge/Live_Case_Study-ravinder0710.github.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ravinder0710.github.io/fraud-project.html)
 [![Power BI](https://img.shields.io/badge/Power_BI-Interactive_Dashboards-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![DAX](https://img.shields.io/badge/DAX-Risk_Formulas_&_KPIs-orange?style=for-the-badge)](https://learn.microsoft.com/en-us/dax/)
 [![Model Context Protocol (MS Power BI MCP & Excel MCP)](https://img.shields.io/badge/Microsoft_Power_BI_MCP_via_VS_Code_through_Claude-Modeling-FF6F00?style=for-the-badge&logo=fastapi&logoColor=white)](https://github.com/jlowin/fastmcp)
@@ -188,8 +189,12 @@ fraud-intelligence-dashboard-powerbi/
 ---
 
 ## 👨‍💼 Author & Contact
+
 **Ravinder Gupta**  
-*Data Analyst | Business Intelligence & Fraud Risk Specialist*  
+*Independent Analytics Consultant | Data & BI Analyst*  
+
 - 📍 **Location:** Gurugram (Delhi-NCR), India  
+- 🌐 **Portfolio:** [ravinder0710.github.io](https://ravinder0710.github.io)  
+- 💼 **LinkedIn:** [linkedin.com/in/ravinder-gupta-da](https://www.linkedin.com/in/ravinder-gupta-da)  
 - 📧 **Email:** [iamravindergupta17@gmail.com](mailto:iamravindergupta17@gmail.com)  
 - 🐙 **GitHub:** [github.com/ravinder0710](https://github.com/ravinder0710)
